@@ -1,0 +1,9 @@
+[package]
+name = "nbrain-mena-wasm"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency no_std WebAssembly kernel for deterministic MENA VAT, ZATCA TLV wire sizing, and Android 16KB ELF64 alignment checks"
+
+[lib]
+crate-type = ["cdylib", "rlib"]

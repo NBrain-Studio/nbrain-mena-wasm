@@ -1,0 +1,13 @@
+{
+  "name": "@nbrain/mena-wasm",
+  "version": "1.0.0",
+  "description": "Zero-dependency W3C WebAssembly kernel for deterministic MENA VAT, ZATCA TLV sizing, and Android 16KB ELF64 alignment checks",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "test": "node --test test/wasm.test.mjs"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use nbrain-mena-wasm in research or production systems, please cite it as below."
+type: software
+title: "nbrain-mena-wasm: W3C WebAssembly Kernel for MENA Compliance & Android 16KB Auditing"
+abstract: "Compact W3C WebAssembly 1.0 kernel and Rust/ESM SDK for browser-edge financial and ELF64 compliance verification."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NBrain-Studio/nbrain-mena-wasm"
+url: "https://nbra.in/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "webassembly"
+  - "wasm"
+  - "rust"
+  - "zatca"
+  - "android-16kb"
+  - "nbrain"
+  - "nadeem-badr"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"
